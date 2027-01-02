@@ -19,14 +19,14 @@
 #         ReadyToSend
 #         main.py
 
-PLACEHOLDER = "[names]" # the string that will be replaced
+PLACEHOLDER = "[name]" # the string that will be replaced
 
 # for each name in invited_names.txt store the names in a list using readlines()
 with open("./Input/Names/invited_names.txt") as names_file:
     name_list = names_file.readlines() # names currently has "\n"
 
-# create a letter using starting_letter.docx
-with open("./Input/Letters/starting_letter.docx") as letter_file:
+# create a letter using starting_letter.txt
+with open("./Input/Letters/starting_letter.txt") as letter_file:
     letter_contents = letter_file.read() # letter contents read as a string
 
     # find and replace placeholder with names in name_list

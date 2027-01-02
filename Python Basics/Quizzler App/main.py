@@ -1,7 +1,7 @@
 import os
 import requests
 from tkinter import *
-os.chdir('/Users/mujiechen/Library/CloudStorage/Dropbox/Courses/100 Days of Code/Quizzler App')
+os.chdir('/Users/mujiechen/Library/Mobile Documents/com~apple~CloudDocs/mujiechen/10-19 Personal/17 Learning/100 Days of Code/Python Basics/Quizzler App')
 from question_model import Question
 from data import question_data
 from quiz_brain import QuizBrain

@@ -4,6 +4,7 @@ from turtle import Turtle
 
 ALIGNMENT = "center"
 FONT = ("Arial", 24, "normal") # font as a tuple
+DATA_FILE = "/Users/mujiechen/Library/Mobile Documents/com~apple~CloudDocs/mujiechen/10-19 Personal/17 Learning/100 Days of Code/Python Basics/Snake Game/data.txt"
 
 class Scoreboard(Turtle):
     def __init__(self):
@@ -12,7 +13,7 @@ class Scoreboard(Turtle):
         self.color("white")
         self.penup()
         self.goto(0, 270)
-        with open("data.txt") as data:
+        with open(DATA_FILE) as data:
             self.high_score = int(data.read()) # add new attribute to track high score, read from save file
         self.update_scoreboard()
         self.hideturtle()
@@ -33,7 +34,7 @@ class Scoreboard(Turtle):
     def reset(self):
         if self.score > self.high_score: # update to all time high_score
             self.high_score = self.score
-        with open("data.txt", mode="w") as data:
+        with open(DATA_FILE, mode="w") as data:
             data.write(f"{self.high_score}") # converts integer to string, writes to original file
         self.score = 0 # reset game's score to zero
         self.update_scoreboard()
