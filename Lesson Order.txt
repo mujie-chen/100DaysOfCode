@@ -1,18 +1,20 @@
 LESSON ORDER
 
-1. Flask basics (Days 54-58)
+1. Flask basics (Days 54-58): about 8-12 hours
    Try: Portfolio Website (Day 83)
 
-2. Full web apps (Days 59-69)
+2. Full web apps (Days 59-69): about 25-35 hours
    Try: Cafe and Wifi Website (Day 88), Todo List Website (Day 89)
 
-3. Deployment (Day 71)
+3. Deployment (Day 71): about 2-4 hours
    Try: put the Portfolio Website (Day 83) online
 
-4. Data science (Days 72-81)
+4. Data science (Days 72-81): about 15-25 hours
    Try: Space Race (Day 99), Police Deaths in the US (Day 100), Predict Earnings (Extra)
 
-5. Remaining portfolio projects (Days 82-100)
+5. Remaining portfolio projects (Days 82-100): about 60-100 hours
    Any order, but leave An Online Shop (Day 97) until late
 
 Need a break? Morse Code Converter (Day 82), Tic Tac Toe (Day 84), Typing Speed Test (Day 86), Breakout (Day 87)
+
+Total: about 110-175 hours. Rough estimates; time for the Try projects is counted in section 5.
