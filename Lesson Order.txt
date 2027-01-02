@@ -19,3 +19,6 @@ LESSON ORDER
    Any order, but leave An Online Shop (Day 96) until late
 
 Need a break? Morse Code Converter (Day 82), Tic Tac Toe (Day 84), Typing Speed Test (Day 86), Breakout (Day 87)
+
+
+Note: after done, create a README of the lessons as my reorgaised folder structure differs from published syllabus
