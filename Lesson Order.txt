@@ -1,0 +1,21 @@
+LESSON ORDER
+
+1. Git/GitHub (Day 71)
+   Notebook: 100 Days of Code (Git and GitHub).ipynb
+
+2. Flask basics (Days 54-58)
+   Try: Portfolio Website (Day 83)
+
+3. Full web apps (Days 59-69)
+   Try: Cafe and Wifi Website (Day 88), Todo List Website (Day 89)
+
+4. Deployment (Day 70)
+   Try: put the Portfolio Website (Day 83) online
+
+5. Data science (Days 72-81)
+   Try: Space Race (Day 98), Police Deaths in the US (Day 99), Predict Earnings (Day 100)
+
+6. Remaining portfolio projects (Days 82-100)
+   Any order, but leave An Online Shop (Day 96) until late
+
+Need a break? Morse Code Converter (Day 82), Tic Tac Toe (Day 84), Typing Speed Test (Day 86), Breakout (Day 87)
